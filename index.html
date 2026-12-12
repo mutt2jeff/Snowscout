@@ -120,7 +120,7 @@
         <a class="store" id="store-ios" aria-disabled="true"><small>iPhone and iPad</small><b>App Store</b><small id="ios-note">Coming soon</small></a>
         <a class="store" id="store-play" aria-disabled="true"><small>Android</small><b>Google Play</b><small id="play-note">Coming soon</small></a>
       </div>
-      <a class="beta-link" href="#beta">Want it now? Join the beta →</a>
+      <a class="beta-link" href="#beta">On iPhone? Join the beta →</a>
     </div>
     <img class="hero-shot" src="images/shot-dashboard.jpg" width="540" height="960"
          alt="StashFinder's dashboard ranking Colorado snow stations by snow score">
@@ -206,16 +206,13 @@
   <section class="block" id="beta">
     <div class="wrap">
       <div class="card">
-        <h2>Join the beta</h2>
-        <p>StashFinder is in a closed beta on Android (Google Play) and iPhone (TestFlight). To join, email us with:</p>
-        <ul class="plain">
-          <li>your phone type (Android or iPhone), and</li>
-          <li>the email address on your Google Play account (Android) or your Apple ID (iPhone).</li>
-        </ul>
+        <h2>iPhone beta</h2>
+        <p>StashFinder is out now on <a href="https://play.google.com/store/apps/details?id=com.snowscout.app">Google Play</a> for Android.
+          The iPhone version is coming to the App Store soon. Until then you can try it through Apple's TestFlight. To join, email us with
+          the email address on your Apple ID.</p>
         <a class="btn" id="signup" href="support.html">Email to sign up</a>
         <p class="sig" style="margin-top:12px">Or write to <span id="addr">support (at) stashfinder (dot) app</span>.
-          Already invited? Android testers: <a href="join.html">two steps to install</a>. iPhone testers get the
-          invitation through Apple's TestFlight app.</p>
+          Already invited? The invitation comes through Apple's TestFlight app.</p>
       </div>
     </div>
   </section>
@@ -238,7 +235,7 @@
     // and the "Coming soon" button turns into a real link (BUGS.md M1).
     var STORES = {
       ios: '',   // e.g. https://apps.apple.com/app/id6838827701
-      play: ''   // e.g. https://play.google.com/store/apps/details?id=com.snowscout.app
+      play: 'https://play.google.com/store/apps/details?id=com.snowscout.app'
     };
     [['ios', 'store-ios', 'ios-note', 'Download on the'], ['play', 'store-play', 'play-note', 'Get it on']].forEach(function (s) {
       var url = STORES[s[0]];
@@ -252,9 +249,9 @@
 
     // The address is put together here rather than written out, to keep it from simple scrapers.
     var addr = ['support', 'stashfinder.app'].join('@');
-    var body = 'Phone (Android or iPhone): \nEmail on my Google Play account or Apple ID: \n';
+    var body = 'Email on my Apple ID: \n';
     document.getElementById('signup').href = 'mailto:' + addr +
-      '?subject=' + encodeURIComponent('StashFinder tester sign-up') + '&body=' + encodeURIComponent(body);
+      '?subject=' + encodeURIComponent('StashFinder iPhone beta sign-up') + '&body=' + encodeURIComponent(body);
     document.getElementById('addr').textContent = addr;
   })();
 </script>
