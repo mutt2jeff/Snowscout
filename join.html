@@ -46,8 +46,8 @@
   </div>
 
   <div class="note" id="iphone" hidden>
-    This beta is for <strong>Android</strong>. The iPhone beta comes through Apple's TestFlight app: email
-    <a href="#" id="mail-iphone">support@stashfinder.app</a> with your Apple ID email to get on the list.
+    This page is for <strong>Android</strong> testers. On iPhone, get StashFinder from the
+    <a href="https://apps.apple.com/app/id6838827701">App Store</a>.
   </div>
 
   <section class="step">
@@ -81,7 +81,7 @@
     var optin = 'https://play.google.com/apps/testing/com.snowscout.app';
     var store = 'https://play.google.com/store/apps/details?id=com.snowscout.app';
     var addr = ['support', 'stashfinder.app'].join('@');
-    ['mail', 'mail-iphone'].forEach(function (id) {
+    ['mail'].forEach(function (id) {
       var a = document.getElementById(id);
       a.href = 'mailto:' + addr + '?subject=' + encodeURIComponent('StashFinder beta');
       a.textContent = addr;
